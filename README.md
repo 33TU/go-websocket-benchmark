@@ -2,7 +2,8 @@
 
 This fork adds [ews](https://github.com/33TU/ews) as a framework, in two
 shapes, and tracks current library versions: ews v0.6.0, gws
-v1.10.3, gorilla v1.5.3, sonic bumped so hertz builds under Go 1.27.
+v1.10.3, gorilla v1.5.3, quickws v0.2.2, nbio v1.7.3, go-netty-ws v1.0.12,
+sonic bumped so hertz builds under Go 1.27.
 
 - `ews`: `transport.Server` without net/http, echo through a `Queue`; the
   counterpart of gws with `WriteAsync`.
@@ -52,6 +53,12 @@ v1.10.3, gorilla v1.5.3, sonic bumped so hertz builds under Go 1.27.
   whole load and ews does it on 191 percent CPU against gws's 343, the same
   1.8 ratio. At 256 KiB ews and ews_sync still move the bytes on about 150
   percent CPU and 160 MB against gws's 400 and 300 MB.
+- [Every README server at ews v0.6.0 with current libraries, 10k connections, desktop](results/all-2026-12-17-9950x3d.md):
+  quickws, nbio and go-netty-ws updated, all eight servers in three passes,
+  plain and TLS. The nbio update changes the client, which lowers every
+  server's CPU in the rate test, gws's most, so ews's lead reads 1.7 there
+  (1.36 over TLS, as before). At 256 KiB nbio v1.7 holds 40 percent less
+  memory and go-netty-ws v1.0.12 takes 64 percent more CPU.
 
 Two things learned running it. The echo test keeps one request in flight
 per connection, so its TPS is connections divided by round trip and every

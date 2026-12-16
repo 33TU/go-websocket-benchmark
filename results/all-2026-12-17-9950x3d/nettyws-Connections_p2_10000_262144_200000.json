@@ -1,0 +1,1 @@
+{"Framework":"nettyws","TPS":100404,"Min":10,"Avg":14288776,"Max":99218970,"TP50":30,"TP75":40,"TP90":67745156,"TP95":81122881,"TP99":95964783,"Used":99596932,"Total":10000,"Success":10000,"Failed":0,"Concurrency":2000}

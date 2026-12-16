@@ -1,0 +1,1 @@
+{"Framework":"nbio_std","TPS":103804,"Min":20,"Avg":15185681,"Max":95823034,"TP50":30,"TP75":30,"TP90":75360791,"TP95":83644587,"TP99":94407059,"Used":96335092,"Total":10000,"Success":10000,"Failed":0,"Concurrency":2000}

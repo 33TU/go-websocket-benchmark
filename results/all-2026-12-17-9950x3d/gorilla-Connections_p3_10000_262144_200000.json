@@ -1,0 +1,1 @@
+{"Framework":"gorilla","TPS":108415,"Min":20,"Avg":13798376,"Max":91820690,"TP50":30,"TP75":30,"TP90":70162237,"TP95":82546704,"TP99":89068041,"Used":92237316,"Total":10000,"Success":10000,"Failed":0,"Concurrency":2000}
