@@ -3,7 +3,7 @@ module go-websocket-benchmark
 go 1.27.0
 
 require (
-	github.com/33TU/ews v0.4.2
+	github.com/33TU/ews v0.5.3-0.20261216165543-26befb024989
 	github.com/antlabs/quickws v0.0.9
 	github.com/bytedance/gopkg v0.1.3
 	github.com/cloudwego/hertz v0.6.4
@@ -16,7 +16,7 @@ require (
 	github.com/lesismal/nbio v1.3.17-0.20230614094246-14330a308627
 	github.com/lesismal/perf v0.0.0-20230606082148-9c91a5b8290c
 	github.com/libp2p/go-reuseport v0.3.0
-	github.com/lxzan/gws v1.10.2
+	github.com/lxzan/gws v1.10.3
 	golang.org/x/time v0.3.0
 	nhooyr.io/websocket v1.8.7
 )
