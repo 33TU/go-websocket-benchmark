@@ -8,7 +8,6 @@ import (
 	"net/http"
 	"os"
 	"os/signal"
-	"time"
 
 	//"time"
 
@@ -88,7 +87,6 @@ func onWebsocket(w http.ResponseWriter, r *http.Request) {
 		log.Printf("upgrade failed: %v", err)
 		return
 	}
-	c.SetDeadline(time.Time{})
 	c.StartReadLoop()
 }
 
