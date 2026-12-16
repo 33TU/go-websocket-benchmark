@@ -1,8 +1,8 @@
 # go-websocket-benchmark
 
 This fork adds [ews](https://github.com/33TU/ews) as a framework, in two
-shapes, and tracks current library versions: ews v0.4.2, gws v1.10.2,
-gorilla v1.5.3, sonic bumped so hertz builds under Go 1.27.
+shapes, and tracks current library versions: ews at main (26befb0), gws
+v1.10.3, gorilla v1.5.3, sonic bumped so hertz builds under Go 1.27.
 
 - `ews`: `transport.Server` without net/http, echo through a `Queue`; the
   counterpart of gws with `WriteAsync`.
@@ -46,6 +46,12 @@ gorilla v1.5.3, sonic bumped so hertz builds under Go 1.27.
   ews at commit 05cd001, fragmented-assembly reservation and pool handles,
   which this harness's single-frame messages never reach; every figure
   within a run's spread of the day before, the same 1.8 ratio.
+- [ews against gws at ews main and gws v1.10.3, 10k connections, desktop](results/ews-vs-gws-2026-12-16-9950x3d.md):
+  ews at commit 26befb0, everything through PR #26, against gws v1.10.3,
+  with gws_std added. Echo ties; in the rate test every server takes the
+  whole load and ews does it on 191 percent CPU against gws's 343, the same
+  1.8 ratio. At 256 KiB ews and ews_sync still move the bytes on about 150
+  percent CPU and 160 MB against gws's 400 and 300 MB.
 
 Two things learned running it. The echo test keeps one request in flight
 per connection, so its TPS is connections divided by round trip and every
