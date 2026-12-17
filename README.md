@@ -1,7 +1,7 @@
 # go-websocket-benchmark
 
 This fork adds [ews](https://github.com/33TU/ews) as a framework, in two
-shapes, and tracks current library versions: ews v0.6.0, gws
+shapes, and tracks current library versions: ews v0.7.0, gws
 v1.10.3, gorilla v1.5.3, quickws v0.2.2, nbio v1.7.3, go-netty-ws v1.0.12,
 sonic bumped so hertz builds under Go 1.27.
 
